@@ -15,10 +15,10 @@ window.I18N = {
     "about.title": "Обо мне", "about.hi": "Привет, я Артём",
     "about.p1": "Собираю видео в Premiere Pro и After Effects. Убираю всё лишнее, держу темп и добавляю чистую графику со звуком так, чтобы ролик хотелось досмотреть.",
     "about.p2": "Работаю с разными форматами: от разговорных YouTube-выпусков и подкастов до динамичных Reels и Shorts.",
-    "about.p3": "Если есть исходники и задача — пиши в Telegram, обсудим детали и сроки.",
+    "about.p3": "Если есть исходники и задача - пиши в Telegram, обсудим детали и сроки.",
     "clients.title": "Мои клиенты", "clients.sub": "Авторы, с которыми я работал, их проекты и отзывы",
     "clients.empty": "Пока здесь пусто",
-    "clients.emptyText": "Я только открываю приём заказов — ваш проект может стать первым в этом списке.",
+    "clients.emptyText": "Я только открываю приём заказов - ваш проект может стать первым в этом списке.",
     "video.soon": "Видео скоро появится", "video.play": "Смотреть", "video.close": "Закрыть"
   },
   en: {
@@ -33,13 +33,13 @@ window.I18N = {
     "w1.kind": "Horizontal video", "w2.kind": "Vertical video",
     "w1.title": "Oskar Hartmann | What is entrepreneurship?",
     "w2.title": "Why aren't my videos getting views?",
-    "about.title": "About", "about.hi": "Hey, I'm Artem",
-    "about.p1": "I edit videos in Premiere Pro and After Effects. I cut the fluff, keep the pacing tight, and add clean motion graphics and sound design so viewers actually stay till the end.",
-    "about.p2": "I work across formats — from talking-head YouTube videos and podcasts to fast-paced Reels and Shorts.",
-    "about.p3": "Got raw footage and an idea? Drop me a message on Telegram and let's talk details.",
+    "about.title": "About", "about.hi": "Hi, I'm Artem",
+    "about.p1": "I edit videos in Premiere Pro and After Effects. I cut out the fluff, keep a tight pace, and add clean graphics and sound so viewers want to watch till the end.",
+    "about.p2": "I work with different formats: from talking-head YouTube videos and podcasts to dynamic Reels and Shorts.",
+    "about.p3": "If you have raw footage and a task - message me on Telegram, we'll discuss the details and timeline.",
     "clients.title": "My clients", "clients.sub": "Creators I've worked with, their projects and reviews",
     "clients.empty": "Nothing here yet",
-    "clients.emptyText": "I'm just opening up for orders — your project could be the first one on this list.",
+    "clients.emptyText": "I'm just opening up for orders - your project could be the first one on this list.",
     "video.soon": "Video coming soon", "video.play": "Watch", "video.close": "Close"
   }
 };
