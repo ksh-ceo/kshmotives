@@ -176,7 +176,7 @@ h2{font-size:40px;margin-bottom:12px}
 .tl.in .tl-ph{opacity:1;transition:opacity .4s ease .5s}
 
 /* ---------- Works ---------- */
-.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
 .work{padding:12px}
 .thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;z-index:1;
   background:radial-gradient(120% 90% at 50% 0%,rgba(47,124,255,.16),transparent 60%),#05070D;color:#fff;font:inherit}
