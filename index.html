@@ -104,35 +104,45 @@
       <h2 data-i18n="works.title">Работы</h2>
       <p class="section-sub" data-i18n="works.sub">Нажмите на ролик, чтобы посмотреть со звуком</p>
     </div>
-    <div class="works">
-      <article class="card work">
-        <button class="thumb v" type="button" data-src="videos/motion.mp4" data-poster="images/motion.jpg" data-format="v"></button>
-        <div class="work-body">
-          <span class="kind" data-i18n="w1.kind">Вертикальное видео</span>
-          <h3 data-i18n="w1.title">Откуда берутся ваши желания?</h3>
-        </div>
-      </article>
-      <article class="card work">
-        <button class="thumb h" type="button" data-src="videos/horizontal.mp4" data-poster="videos/horizontal.jpg" data-format="h"></button>
-        <div class="work-body">
-          <span class="kind" data-i18n="w2.kind">Горизонтальное видео</span>
-          <h3 data-i18n="w2.title">Оскар Хартманн | А что такое предпринимательство?</h3>
-        </div>
-      </article>
-      <article class="card work">
-        <button class="thumb v" type="button" data-src="videos/vertical.mp4" data-poster="videos/vertical.jpg" data-format="v"></button>
-        <div class="work-body">
-          <span class="kind" data-i18n="w3.kind">Вертикальное видео</span>
-          <h3 data-i18n="w3.title">Почему ролики не набирают просмотры?</h3>
-        </div>
-      </article>
-      <article class="card work">
-        <button class="thumb v" type="button" data-src="videos/fitness.mp4" data-poster="videos/fitness.jpg" data-format="v"></button>
-        <div class="work-body">
-          <span class="kind" data-i18n="w4.kind">Вертикальное видео</span>
-          <h3 data-i18n="w4.title">Восстановление за 2 минуты</h3>
-        </div>
-      </article>
+
+    <div class="works-group">
+      <h3 class="works-cat" data-i18n="works.vertical">Вертикальные видео</h3>
+      <div class="works works-v">
+        <article class="card work">
+          <button class="thumb v" type="button" data-src="videos/motion.mp4" data-poster="images/motion.jpg" data-format="v"></button>
+          <div class="work-body">
+            <span class="kind" data-i18n="w1.kind">Вертикальное видео</span>
+            <h3 data-i18n="w1.title">Откуда берутся ваши желания?</h3>
+          </div>
+        </article>
+        <article class="card work">
+          <button class="thumb v" type="button" data-src="videos/vertical.mp4" data-poster="videos/vertical.jpg" data-format="v"></button>
+          <div class="work-body">
+            <span class="kind" data-i18n="w3.kind">Вертикальное видео</span>
+            <h3 data-i18n="w3.title">Почему ролики не набирают просмотры?</h3>
+          </div>
+        </article>
+        <article class="card work">
+          <button class="thumb v" type="button" data-src="videos/fitness.mp4" data-poster="videos/fitness.jpg" data-format="v"></button>
+          <div class="work-body">
+            <span class="kind" data-i18n="w4.kind">Вертикальное видео</span>
+            <h3 data-i18n="w4.title">Восстановление за 2 минуты</h3>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="works-group">
+      <h3 class="works-cat" data-i18n="works.horizontal">Горизонтальные видео</h3>
+      <div class="works works-h">
+        <article class="card work">
+          <button class="thumb h" type="button" data-src="videos/horizontal.mp4" data-poster="videos/horizontal.jpg" data-format="h"></button>
+          <div class="work-body">
+            <span class="kind" data-i18n="w2.kind">Горизонтальное видео</span>
+            <h3 data-i18n="w2.title">Оскар Хартманн | А что такое предпринимательство?</h3>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
