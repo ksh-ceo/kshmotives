@@ -1,13 +1,15 @@
 /* Тексты сайта на двух языках. Меняй здесь. */
 window.I18N = {
   ru: {
-    "nav.works": "Работы", "nav.about": "Обо мне", "nav.clients": "Клиенты",
+    "nav.works": "Работы", "nav.about": "Обо мне",
     "hero.hi": "Привет", "hero.name": ", я Артём!",
     "hero.sub": "Монтирую горизонтальные и вертикальные видео с анимациями и motion-графикой",
     "roll.pre": "Делаю ролики, которые",
     "roll.words": ["досматривают", "сохраняют", "пересылают друзьям", "приводят клиентов"],
     "tl.titles": "Титры", "tl.info": "Инфографика", "tl.hook": "Хук", "tl.head": "Говорящая голова", "tl.music": "Музыка",
-    "cta.contact": "Связаться со мной", "cta.works": "Мои работы", "cta.order": "Заказать монтаж", "cta.first": "Стать первым клиентом",
+    "cta.contact": "Связаться со мной", "cta.works": "Мои работы", "cta.order": "Заказать монтаж",
+    "cta.finalTitle": "Готовы обсудить ваш ролик?",
+    "cta.finalSub": "Скиньте исходники или референс в Telegram — прикину формат, сроки и стоимость монтажа.",
     "works.title": "Работы", "works.sub": "Нажмите на ролик, чтобы посмотреть со звуком",
     "works.vertical": "Вертикальные видео", "works.horizontal": "Горизонтальные видео",
     "w1.kind": "Вертикальное видео", "w2.kind": "Горизонтальное видео", "w3.kind": "Вертикальное видео", "w4.kind": "Вертикальное видео",
@@ -19,19 +21,18 @@ window.I18N = {
     "about.p1": "Собираю видео в Premiere Pro и After Effects. Убираю всё лишнее, держу темп и добавляю чистую графику со звуком так, чтобы ролик хотелось досмотреть.",
     "about.p2": "Работаю с разными форматами: от разговорных YouTube-выпусков и подкастов до динамичных Reels и Shorts.",
     "about.p3": "Если есть исходники и задача - пиши в Telegram, обсудим детали и сроки.",
-    "clients.title": "Мои клиенты", "clients.sub": "Авторы, с которыми я работал, их проекты и отзывы",
-    "clients.empty": "Пока здесь пусто",
-    "clients.emptyText": "Я только открываю приём заказов - ваш проект может стать первым в этом списке.",
     "video.soon": "Видео скоро появится", "video.play": "Смотреть", "video.close": "Закрыть"
   },
   en: {
-    "nav.works": "Works", "nav.about": "About", "nav.clients": "Clients",
+    "nav.works": "Works", "nav.about": "About",
     "hero.hi": "Hi", "hero.name": ", I'm Artem!",
     "hero.sub": "I edit horizontal and vertical videos with animation and motion graphics",
     "roll.pre": "I make videos that",
     "roll.words": ["get watched to the end", "get saved", "get shared", "bring in clients"],
     "tl.titles": "Titles", "tl.info": "Infographics", "tl.hook": "Hook", "tl.head": "Talking head", "tl.music": "Music",
-    "cta.contact": "Contact me", "cta.works": "My works", "cta.order": "Order an edit", "cta.first": "Become the first client",
+    "cta.contact": "Contact me", "cta.works": "My works", "cta.order": "Order an edit",
+    "cta.finalTitle": "Ready to discuss your video?",
+    "cta.finalSub": "Send your raw footage or a reference on Telegram — I'll estimate the format, timeline, and cost.",
     "works.title": "Works", "works.sub": "Click a video to watch it with sound",
     "works.vertical": "Vertical videos", "works.horizontal": "Horizontal videos",
     "w1.kind": "Vertical video", "w2.kind": "Horizontal video", "w3.kind": "Vertical video", "w4.kind": "Vertical video",
@@ -43,9 +44,6 @@ window.I18N = {
     "about.p1": "I edit videos in Premiere Pro and After Effects. I cut out the fluff, keep a tight pace, and add clean graphics and sound so viewers want to watch till the end.",
     "about.p2": "I work with different formats: from talking-head YouTube videos and podcasts to dynamic Reels and Shorts.",
     "about.p3": "If you have raw footage and a task - message me on Telegram, we'll discuss the details and timeline.",
-    "clients.title": "My clients", "clients.sub": "Creators I've worked with, their projects and reviews",
-    "clients.empty": "Nothing here yet",
-    "clients.emptyText": "I'm just opening up for orders - your project could be the first one on this list.",
     "video.soon": "Video coming soon", "video.play": "Watch", "video.close": "Close"
   }
 };
