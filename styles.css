@@ -131,59 +131,25 @@ h2{font-size:40px;margin-bottom:12px}
 .roll-bar i{position:absolute;inset:0;background:linear-gradient(90deg,rgba(47,124,255,.35),rgba(79,209,255,.95),rgba(47,124,255,.35)) 0 0/180px 100% repeat-x;animation:flow 2.4s linear infinite}
 @keyframes flow{to{background-position:-180px 0}}
 
-/* ---------- Hero timeline ---------- */
-.hero-art{justify-self:end;width:100%}
-.tl{position:relative;border:1px solid var(--line);border-radius:16px;padding:14px 14px 16px;
-  background:linear-gradient(180deg,rgba(19,26,43,.82),rgba(11,15,26,.82));
-  box-shadow:0 40px 90px -50px rgba(47,124,255,.55),inset 0 1px 0 rgba(255,255,255,.03);
-  font-size:11px;color:var(--muted);user-select:none;-webkit-user-select:none}
-.tl-head{display:flex;align-items:center;gap:8px;margin-bottom:12px}
-.badge{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:5px;background:#00005B;border:1px solid #9999FF;color:#9999FF;font:700 9px/1 Arial,Helvetica,sans-serif;flex:none}
-.tl-name{color:var(--text);font-weight:600;font-size:12px}
-.tl-tc{margin-left:auto;font:600 13px/1 var(--font);font-variant-numeric:tabular-nums;color:var(--cyan);letter-spacing:.03em}
-.tl-grid{position:relative;--p:0;cursor:ew-resize}
-/* мини-монитор (Program) */
-.mon{margin:0 0 12px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#05070C}
-.mon-scr{position:relative;height:216px;background:#000;contain:strict}
-.mon-scr img{position:absolute;top:0;left:50%;height:100%;width:auto;aspect-ratio:9/16;transform:translateX(-50%);opacity:0;object-fit:cover}
-.mon-scr img.on{opacity:1}
-.mon-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:26px;padding:0 10px;border-top:1px solid var(--line);font:500 10px/1 var(--font);color:var(--dim);font-variant-numeric:tabular-nums}
-.mon-fit::after{content:"";display:inline-block;margin-left:5px;border:3px solid transparent;border-top-color:currentColor;vertical-align:-1px}
-.mon-ctl{display:flex;gap:10px}
-.mon-ctl svg{width:11px;height:11px;fill:currentColor;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
-.mon-res{justify-self:end}
-.clip .th{flex:none;width:16px;align-self:stretch;margin:0 0 0 -7px;background:#0B0F1A center/cover no-repeat;border-right:1px solid rgba(110,170,255,.35)}
-.tl-ruler{position:relative;height:18px;margin:0 0 6px 30px;border-bottom:1px solid var(--line);
-  background:
-    repeating-linear-gradient(90deg,rgba(150,180,255,.28) 0 1px,transparent 1px 33.333%) left bottom/100% 9px no-repeat,
-    repeating-linear-gradient(90deg,rgba(150,180,255,.14) 0 1px,transparent 1px 6.6666%) left bottom/100% 4px no-repeat}
-.tl-ruler span{position:absolute;top:0;padding-left:4px;font:500 11px/1 var(--font);font-variant-numeric:tabular-nums;color:var(--dim)}
-.tl-row{display:grid;grid-template-columns:30px 1fr;align-items:center;height:28px;margin-top:5px}
-.tl-lab{font:600 10px/1 "SF Mono",Menlo,Consolas,monospace;color:var(--dim)}
-.tl-track{position:relative;height:100%;border-radius:6px;background:rgba(255,255,255,.022)}
-.clip{position:absolute;top:2px;bottom:2px;left:var(--x);width:var(--w);display:flex;align-items:center;gap:6px;padding:0 7px;border-radius:5px;overflow:hidden;
-  border:1px solid;white-space:nowrap;transition:border-color .2s,background-color .2s,box-shadow .2s}
-.clip em{font-style:normal;font-weight:600;overflow:hidden;text-overflow:ellipsis}
-.clip .badge{width:14px;height:14px;border-radius:4px;font-size:7px}
-.clip.fx{gap:4px;padding:0 5px}.clip em{font-size:10.5px}
-.clip.v{padding-left:7px;background:rgba(47,124,255,.24);border-color:rgba(110,170,255,.45);color:#CFE0FF}
-.clip.fx{background:rgba(153,153,255,.15);border-color:rgba(153,153,255,.42);color:#D3D3FF}
-.clip.a{padding:0 4px;background:rgba(79,209,255,.08);border-color:rgba(79,209,255,.3)}
-.clip.s,.clip.m{background:rgba(140,200,255,.12);border-color:rgba(140,200,255,.35);color:#CDE7FF}
-.clip.s{padding:0 4px;justify-content:center}
-.wave{width:100%;height:100%}
-.wave path{stroke:rgba(79,209,255,.75);stroke-width:1;fill:none}
-.clip.hot{box-shadow:0 0 0 1px rgba(160,210,255,.35) inset,0 0 18px -6px rgba(79,209,255,.6)}
-.clip.v.hot{background:rgba(47,124,255,.34);border-color:rgba(140,190,255,.8)}
-.clip.fx.hot{background:rgba(153,153,255,.24);border-color:rgba(180,180,255,.8)}
-.clip.s.hot,.clip.m.hot{border-color:rgba(160,215,255,.75)}
-.tl-ph{position:absolute;top:0;bottom:-4px;left:calc(30px + (100% - 30px) * var(--p));width:0;border-left:1.5px solid var(--cyan);pointer-events:none;
-  filter:drop-shadow(0 0 4px rgba(79,209,255,.7))}
-.tl-ph::before{content:"";position:absolute;top:0;left:-6.5px;width:11px;height:12px;background:var(--cyan);clip-path:polygon(0 0,100% 0,100% 60%,50% 100%,0 60%)}
-.js .tl .clip{clip-path:inset(0 100% 0 0)}
-.js .tl .tl-ph{opacity:0}
-.tl.in .clip{clip-path:inset(0 0 0 0);transition:clip-path .55s cubic-bezier(.6,0,.2,1) calc(var(--i) * 70ms),border-color .2s,background-color .2s,box-shadow .2s}
-.tl.in .tl-ph{opacity:1;transition:opacity .4s ease .5s}
+/* ---------- Hero: montage in motion ---------- */
+.hero-art{justify-self:end;width:100%;pointer-events:none}
+.cut-art{display:block;width:100%;height:auto;overflow:visible}
+.cut-piece{animation:cut-slide 8s cubic-bezier(.22,.8,.2,1) infinite both;will-change:transform,opacity}
+.cut-a{--from:-135px;--shift:18px;animation-delay:1.05s}
+.cut-b{--from:125px;--shift:-27px;animation-delay:1.12s}
+.cut-c{--from:-150px;--shift:22px;animation-delay:1.19s}
+.cut-d{--from:160px;--shift:-15px;animation-delay:1.26s}
+.cut-e{--from:-120px;--shift:27px;animation-delay:1.33s}
+.cut-f{--from:150px;--shift:-20px;animation-delay:1.40s}
+.cut-g{--from:-130px;--shift:15px;animation-delay:1.47s}
+.cut-lines{animation:cut-lines 8s ease 1s infinite both}
+@keyframes cut-slide{
+  0%{transform:translateX(var(--from));opacity:0}
+  11%{opacity:1} 19%,65%{transform:translateX(0);opacity:1}
+  71%{transform:translateX(var(--shift));opacity:1} 79%,96%{transform:translateX(0);opacity:1}
+  100%{transform:translateX(0);opacity:0}
+}
+@keyframes cut-lines{0%,12%{opacity:0}25%,85%{opacity:1}100%{opacity:0}}
 
 /* ---------- Works ---------- */
 .works-group + .works-group{margin-top:44px}
@@ -302,4 +268,4 @@ h2{font-size:40px;margin-bottom:12px}
   html{scroll-behavior:auto}
 }
 @media (max-width:980px){ .hero-art{justify-self:start} }
-@media (hover:none) and (min-width:761px){ .watch{gap:8px;padding:0 20px 0 18px} .watch span{max-width:120px} .tl-grid{cursor:default} }
+@media (hover:none) and (min-width:761px){ .watch{gap:8px;padding:0 20px 0 18px} .watch span{max-width:120px} }
