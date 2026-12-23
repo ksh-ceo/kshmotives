@@ -83,8 +83,28 @@
     }
     if (wave) wave.innerHTML = '<path d="' + d + '"/>';
     var p = 0, last = null, scrub = false, on = false, visible = true, LOOP = 10000, FR = 30 * 24;
+    // мини-монитор: кадры грузим, только если декорация реально видна (на телефоне она скрыта)
+    var frames = {}, cur = null, loaded = false, art = tl.closest(".hero-art");
+    [].forEach.call(tl.querySelectorAll(".mon-scr img"), function (im) { frames[im.dataset.f] = im; });
+    var stack = clips.filter(function (c) { return c.el.dataset.f; })
+      .sort(function (a, b) { return a.el.classList.contains("fx") ? -1 : b.el.classList.contains("fx") ? 1 : 0; });
+    function load() {
+      if (loaded || !art || getComputedStyle(art).display === "none") return;
+      loaded = true;
+      Object.keys(frames).forEach(function (k) { frames[k].src = "images/tl/" + k + ".webp"; });
+      stack.forEach(function (c) { var th = c.el.querySelector(".th"); if (th) th.style.backgroundImage = "url(images/tl/" + c.el.dataset.f + ".webp)"; });
+    }
+    load();
+    window.addEventListener("resize", load, { passive: true });
+    function show(f) {
+      if (!f || f === cur) return;
+      if (cur && frames[cur]) frames[cur].classList.remove("on");
+      if (frames[f]) frames[f].classList.add("on");
+      cur = f;
+    }
     function render() {
       grid.style.setProperty("--p", p.toFixed(4));
+      for (var k = 0; k < stack.length; k++) { var c = stack[k]; if (p >= c.x && p <= c.x + c.w) { show(c.el.dataset.f); break; } }
       var f = Math.floor(p * FR);
       tc.textContent = "00:00:" + pad(Math.floor(f / 24)) + ":" + pad(f % 24);
       clips.forEach(function (c) { c.el.classList.toggle("hot", p >= c.x && p <= c.x + c.w); });
