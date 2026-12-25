@@ -219,3 +219,9 @@ h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-
   .about-section .tools{grid-area:tools;margin-top:10px}
   .horizontal-work{width:100%;margin-inline:auto}
 }
+
+/* Курсив в заголовках: высота букв как у первого слова */
+.section-title em{font-size-adjust:.535}
+@media(max-width:760px){
+  .section-title{font-size:clamp(28px,8.4vw,34px)}
+}
