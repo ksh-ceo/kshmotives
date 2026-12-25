@@ -64,7 +64,7 @@ h1{font-size:clamp(46px,6.6vw,92px);line-height:.98;position:relative}
 h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-height:1.15;white-space:nowrap}
 .hero-text{margin:20px 0 0;color:var(--soft);font-size:18px;line-height:1.65;position:relative}
 .hero .actions{justify-content:center;position:relative}
-.hero-deco{position:absolute;left:50%;top:44%;width:min(640px,80vw);height:auto;transform:translate(-50%,-50%);opacity:.38;filter:blur(3px);pointer-events:none;user-select:none;animation:float-y 9s ease-in-out infinite}
+.hero-deco{position:absolute;left:50%;top:48%;width:min(1040px,94vw);height:auto;transform:translate(-50%,-50%);opacity:.42;mix-blend-mode:screen;pointer-events:none;user-select:none;animation:float-y 9s ease-in-out infinite}
 @keyframes float-y{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-56%)}}
 
 /* Обо мне */
@@ -202,4 +202,13 @@ h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-
   html{scroll-behavior:auto}
   *,*::before,*::after{transition-duration:.01ms!important;animation:none!important}
   .button:hover{transform:none}
+}
+
+/* Компьютер: всё по центру, общая ширина блоков */
+@media(min-width:761px){
+  .about-section,.work-section,.faq-section{width:min(960px,calc(100% - 64px))}
+  .about-section,.work-section{text-align:center}
+  .about-heading,.tools{justify-content:center}
+  .about-copy{margin-inline:auto}
+  .horizontal-work{width:100%;margin-inline:auto}
 }
