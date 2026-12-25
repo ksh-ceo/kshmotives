@@ -54,7 +54,7 @@ ul{margin:0;padding:0;list-style:none}
 h1,.section-title,.contact-section h2{font-weight:700;letter-spacing:-.045em;line-height:1.05;margin:0}
 h1 em,.section-title em,.contact-section h2 em{
   font-family:var(--serif);font-style:italic;font-weight:500;color:var(--italic);
-  font-size:1.1em;line-height:1;letter-spacing:-.01em;vertical-align:baseline;
+  font-size:1.15em;line-height:1;letter-spacing:-.01em;vertical-align:baseline;
 }
 .section-title{font-size:clamp(34px,4vw,52px);white-space:nowrap}
 
@@ -86,7 +86,6 @@ h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-
 .work-section,.faq-section{padding-top:110px;scroll-margin-top:0}
 .work-section .section-title{margin-bottom:44px}
 .group-title{font-size:15px;font-weight:600;margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.group-title+.horizontal-work,
 .vertical-grid+.group-title{margin-top:52px}
 .vertical-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .work-media{position:relative;display:block;padding:0;width:100%;overflow:hidden;border:1px solid rgba(255,255,255,.10);border-radius:12px;background:#101a27;cursor:pointer}
@@ -99,7 +98,7 @@ h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-
 .work-media:hover .play{transform:translate(-50%,-50%) scale(1.06);background:rgba(7,14,23,.8)}
 .work h4{margin:14px 0 0;font-size:14px;line-height:1.45;font-weight:600}
 .work p{margin:4px 0 0;color:var(--muted);font-size:13px}
-.horizontal-work{width:min(690px,100%)}
+.horizontal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 
 /* FAQ */
 .faq-section{display:grid;grid-template-columns:1fr 1.15fr;gap:64px}
@@ -184,6 +183,7 @@ h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-
   .work-section .section-title{margin-bottom:32px}
   .vertical-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
   .vertical-grid .work:last-child{grid-column:1/-1;width:calc((100% - 12px)/2);justify-self:center}
+  .horizontal-grid{grid-template-columns:1fr;gap:28px}
   .work h4{font-size:13px}
   .work p{font-size:12px}
   .play{width:44px;height:44px}
@@ -217,11 +217,8 @@ h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-
   .about-heading .section-title em{display:block}
   .about-copy{grid-area:copy;margin:0;max-width:none;text-wrap:pretty}
   .about-section .tools{grid-area:tools;margin-top:10px}
-  .horizontal-work{width:100%;margin-inline:auto}
 }
 
-/* Курсив в заголовках: высота букв как у первого слова */
-.section-title em{font-size-adjust:.535}
 @media(max-width:760px){
   .section-title{font-size:clamp(28px,8.4vw,34px)}
 }
