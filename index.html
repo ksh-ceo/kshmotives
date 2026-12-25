@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070d18">
+  <meta name="theme-color" content="#070c16">
   <meta name="description" content="Артём — монтаж видео для YouTube, подкастов, Reels и Shorts. Работы и контакты.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="kshmotives — видеомонтаж">
-  <meta property="og:description" content="Монтаж видео для YouTube и соцсетей. Избранные работы Артёма.">
+  <meta property="og:title" content="ksh portfolio">
+  <meta property="og:description" content="Монтаж видео для YouTube и соцсетей. Работы Артёма.">
   <meta property="og:image" content="https://kshmotives.vercel.app/og.png?v=3">
   <meta property="og:url" content="https://kshmotives.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
-  <title>kshmotives — видеомонтаж</title>
+  <title>ksh portfolio</title>
   <link rel="icon" href="favicon.ico" sizes="48x48">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -23,92 +23,133 @@
 </head>
 <body>
 <a class="skip-link" href="#works">Перейти к работам</a>
+
+<div class="backdrop" aria-hidden="true">
+  <span class="glow glow-blue"></span>
+  <span class="glow glow-red"></span>
+</div>
+
 <header class="header">
   <div class="header-inner container">
-    <a class="logo" href="#top" aria-label="kshmotives — наверх">kshmotives<span class="logo-dot">.</span></a>
+    <a class="logo" href="#top" aria-label="ksh — наверх">
+      <img src="images/logo-96.png" srcset="images/logo-96.png 1x, images/logo-192.png 2x" alt="" width="34" height="34">
+      <span>ksh<span class="logo-dot">.</span></span>
+    </a>
     <nav class="nav" aria-label="Основная навигация">
-      <a href="#works">Работы</a><a href="#about">Обо мне</a><a href="#faq">FAQ</a>
+      <a href="#about">Обо мне</a><a href="#works">Работы</a><a href="#faq">FAQ</a>
     </nav>
-    <a class="header-contact" href="#contact">Связаться <span aria-hidden="true">↗</span></a>
+    <a class="header-contact" href="#contact">Связаться</a>
   </div>
 </header>
+
 <main id="top">
   <section class="hero container" aria-labelledby="hero-title">
-    <p class="eyebrow"><span class="eyebrow-dot"></span> АРТЁМ · ВИДЕОМОНТАЖ</p>
-    <h1 id="hero-title">Монтаж видео<br><em>с вниманием к деталям.</em></h1>
-    <p class="hero-description">Монтирую видео для YouTube и соцсетей.<br>Собираю кадры, графику и звук в одну историю.</p>
-    <div class="hero-actions">
-      <a class="button button-light" href="#works"><span>Смотреть работы</span><span aria-hidden="true">↓</span></a>
-      <a class="button button-outline" href="#contact"><span>Связаться</span><span aria-hidden="true">↗</span></a>
+    <span class="mark mark-1" aria-hidden="true"></span>
+    <span class="mark mark-2" aria-hidden="true"></span>
+    <span class="mark mark-3" aria-hidden="true"></span>
+    <span class="hero-key" aria-hidden="true"></span>
+    <h1 id="hero-title">Режу лишнее<br><em>оставляю главное.</em></h1>
+    <p class="hero-text">Монтирую ролики для YouTube и соцсетей:<br> выпуски, подкасты, Reels и Shorts.</p>
+    <div class="actions">
+      <a class="button" href="#works">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg>
+        Работы
+      </a>
+      <a class="button" href="#contact">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>
+        Связаться
+      </a>
     </div>
-    <a class="hero-scroll" href="#works">ЛИСТАЙТЕ НИЖЕ <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <section class="about-section container" id="about" aria-labelledby="about-title">
+    <p class="label">Обо мне</p>
+    <div class="about-heading">
+      <img class="portrait" src="images/about.jpg" alt="Портрет Артёма" width="120" height="120">
+      <h2 class="section-title" id="about-title">Привет, я <em>Артём</em></h2>
+    </div>
+    <div class="about-copy">
+      <p>Собираю видео в Premiere Pro и After Effects. Убираю всё лишнее, держу темп и добавляю чистую графику со звуком так, чтобы ролик хотелось досмотреть.</p>
+      <p>Работаю с разными форматами: от разговорных YouTube-выпусков и подкастов до динамичных Reels и Shorts.</p>
+      <p>Если есть исходники и задача — пиши в Telegram, обсудим детали и сроки.</p>
+    </div>
+    <ul class="tools" aria-label="Программы">
+      <li>Premiere Pro</li><li>After Effects</li><li>Photoshop</li>
+    </ul>
   </section>
 
   <section class="work-section container" id="works" aria-labelledby="works-title">
-    <div class="section-heading">
-      <div><p class="section-kicker"><span>01</span> / ПОРТФОЛИО</p><h2 id="works-title">Избранные <em>работы</em></h2></div>
-      <p class="section-description">Выберите ролик, чтобы <br>посмотреть его со звуком.</p>
-    </div>
-    <div class="group-heading"><h3>Вертикальные видео</h3><span>01 — 03</span></div>
+    <h2 class="section-title" id="works-title">Избранные <em>работы</em></h2>
+
+    <h3 class="group-title">Вертикальные</h3>
     <div class="vertical-grid">
       <article class="work">
         <button class="work-media vertical" type="button" data-video="videos/motion.mp4" data-poster="images/motion.jpg" data-title="Откуда берутся ваши желания?" aria-label="Смотреть: Откуда берутся ваши желания?">
           <img src="images/motion.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13L18.5 12z"/></svg></span>
         </button>
-        <div class="work-caption"><h4>Откуда берутся ваши желания?</h4><span>01</span></div>
+        <h4>Откуда берутся ваши желания?</h4>
       </article>
       <article class="work">
         <button class="work-media vertical" type="button" data-video="videos/vertical.mp4" data-poster="images/vertical.jpg" data-title="Почему ролики не набирают просмотры?" aria-label="Смотреть: Почему ролики не набирают просмотры?">
           <img src="images/vertical.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13L18.5 12z"/></svg></span>
         </button>
-        <div class="work-caption"><h4>Почему ролики не набирают просмотры?</h4><span>02</span></div>
+        <h4>Почему ролики не набирают просмотры?</h4>
       </article>
       <article class="work">
         <button class="work-media vertical" type="button" data-video="videos/safronov.mp4" data-poster="images/safronov.jpg" data-title="Рилс для команды Сафронова" aria-label="Смотреть: Рилс для команды Сафронова">
           <img src="images/safronov.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13L18.5 12z"/></svg></span>
         </button>
-        <div class="work-caption"><div><h4>Рилс для команды Сафронова</h4><p>Клиентский проект</p></div><span>03</span></div>
+        <h4>Рилс для команды Сафронова</h4>
+        <p>Клиентский проект</p>
       </article>
     </div>
-    <div class="group-heading horizontal-heading"><h3>Горизонтальное видео</h3><span>04</span></div>
+
+    <h3 class="group-title">Горизонтальные</h3>
     <article class="work horizontal-work">
       <button class="work-media horizontal" type="button" data-video="videos/horizontal.mp4" data-poster="images/horizontal.jpg" data-title="Оскар Хартманн — о предпринимательстве" aria-label="Смотреть: Оскар Хартманн — о предпринимательстве">
         <img src="images/horizontal.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13L18.5 12z"/></svg></span>
       </button>
-      <div class="work-caption"><div><h4>Оскар Хартманн — о предпринимательстве</h4><p>Фрагмент</p></div><span>04</span></div>
+      <h4>Оскар Хартманн — о предпринимательстве</h4>
+      <p>Фрагмент</p>
     </article>
   </section>
 
-  <section class="about-section container" id="about" aria-labelledby="about-title">
-    <p class="section-kicker"><span>02</span> / ОБО МНЕ</p>
-    <div class="about-heading"><img class="portrait" src="images/about.jpg" alt="Портрет Артёма"><h2 id="about-title">Привет, я <em>Артём</em></h2></div>
-    <div class="about-copy">
-      <p>Собираю видео в Premiere Pro и After Effects. Убираю всё лишнее, держу темп и добавляю чистую графику со звуком так, чтобы ролик хотелось досмотреть.</p>
-      <p>Работаю с разными форматами: от разговорных YouTube-выпусков и подкастов до динамичных Reels и Shorts.</p>
-      <p>Если есть исходники и задача — пиши в Telegram, обсудим детали и сроки.</p>
-      <div class="tools" aria-label="Программы"><span>Premiere Pro</span><span>After Effects</span></div>
-    </div>
-  </section>
-
   <section class="faq-section container" id="faq" aria-labelledby="faq-title">
-    <div class="faq-intro"><p class="section-kicker"><span>03</span> / FAQ</p><h2 id="faq-title">Частые <em>вопросы</em></h2><p>Коротко о том, <br>как начать работу.</p></div>
+    <div class="faq-intro">
+      <span class="faq-deco" aria-hidden="true">?</span>
+      <p class="label">FAQ</p>
+      <h2 class="section-title" id="faq-title">Частые <em>вопросы</em></h2>
+    </div>
     <div class="faq-list">
-      <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-1"><span>Сколько стоит монтаж?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-answer" id="answer-1" inert><div><p>Стоимость зависит от формата, длительности и сложности ролика. Расскажи о задаче — обсудим детали и цену.</p></div></div></div>
-      <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-2"><span>Что нужно для начала работы?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-answer" id="answer-2" inert><div><p>Пришли исходники, расскажи о задаче и, если есть, покажи референсы. Вместе уточним формат и детали.</p></div></div></div>
-      <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-3"><span>Какие сроки?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-answer" id="answer-3" inert><div><p>Срок зависит от объёма исходников и сложности монтажа. Согласуем его до начала работы.</p></div></div></div>
-      <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-4"><span>Можно ли внести правки?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-answer" id="answer-4" inert><div><p>Да, правки возможны. Их объём и условия обсудим до начала работы.</p></div></div></div>
+      <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-1"><span>Сколько стоит монтаж?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-answer" id="answer-1" inert><div><p>Зависит от формата, длительности и сложности ролика. Расскажи о задаче — назову цену.</p></div></div></div>
+      <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-2"><span>Что нужно для начала работы?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-answer" id="answer-2" inert><div><p>Исходники, пару слов о задаче и, если есть, референсы.</p></div></div></div>
+      <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-3"><span>Какие сроки?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-answer" id="answer-3" inert><div><p>Зависят от объёма исходников и сложности монтажа. Срок согласуем до начала работы.</p></div></div></div>
+      <div class="faq-item"><button class="faq-question" type="button" aria-expanded="false" aria-controls="answer-4"><span>Можно ли внести правки?</span><span class="faq-icon" aria-hidden="true"></span></button><div class="faq-answer" id="answer-4" inert><div><p>Да. Количество правок обсуждаем заранее, до старта.</p></div></div></div>
     </div>
   </section>
 
-  <section class="contact-section container" id="contact" aria-labelledby="contact-title">
-    <p class="section-kicker"><span>04</span> / КОНТАКТЫ</p>
-    <h2 id="contact-title">Есть идея для видео?<br><em>Давай обсудим.</em></h2>
-    <p>Расскажи о задаче или пришли референс — обсудим формат, сроки и стоимость.</p>
-    <div class="contact-actions"><a class="button button-light" href="https://t.me/kshmotives" target="_blank" rel="noopener noreferrer">Написать в Telegram <span aria-hidden="true">↗</span></a><a class="button button-outline" href="mailto:kshmotives@gmail.com">Написать на почту <span aria-hidden="true">↗</span></a></div>
-    <a class="email-address" href="mailto:kshmotives@gmail.com">kshmotives@gmail.com</a>
+  <section class="contact-section" id="contact" aria-labelledby="contact-title">
+    <span class="mark mark-4" aria-hidden="true"></span>
+    <span class="mark mark-5" aria-hidden="true"></span>
+    <span class="mark mark-6" aria-hidden="true"></span>
+    <div class="container">
+      <h2 id="contact-title">Есть идея для видео?<br><em>Давай обсудим.</em></h2>
+      <div class="actions">
+        <a class="button" href="https://t.me/kshmotives" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg>
+          Telegram
+        </a>
+        <a class="button" href="mailto:kshmotives@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></svg>
+          Email
+        </a>
+      </div>
+    </div>
   </section>
 </main>
-<footer class="footer container"><a class="footer-logo" href="#top">kshmotives<span class="logo-dot">.</span></a><span>© 2026 · Артём</span><a href="#top">Наверх ↑</a></footer>
+
+<footer class="footer">© 2026 artem <span aria-hidden="true">|</span> ksh</footer>
+
 <dialog class="video-dialog" aria-labelledby="dialog-title">
   <div class="dialog-inner"><div class="dialog-header"><h2 id="dialog-title">Видео</h2><button class="dialog-close" type="button" aria-label="Закрыть видео">×</button></div><video controls playsinline preload="none"></video><p class="video-error" role="status" hidden>Не удалось загрузить видео. Попробуйте ещё раз позже.</p></div>
 </dialog>

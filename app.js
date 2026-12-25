@@ -43,3 +43,4 @@ dialog.addEventListener('close', () => {
   errorMessage.hidden = true;
   if (previousFocus) previousFocus.focus();
 });
+
