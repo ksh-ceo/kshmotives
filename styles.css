@@ -225,3 +225,15 @@ h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-
 @media(max-width:760px){
   .section-title{font-size:clamp(28px,8.4vw,34px)}
 }
+
+/* Телефон: убираем тяжёлые эффекты, из-за которых FAQ дёргался на iPhone */
+@media(max-width:760px){
+  .header-inner{background:rgba(7,12,22,.96);backdrop-filter:none;-webkit-backdrop-filter:none}
+  .glow,.faq-intro::before,.contact-section::before,.contact-section::after,.mark{filter:none}
+  .glow-blue{background:radial-gradient(closest-side,rgba(28,66,140,.45),transparent)}
+  .glow-red{background:radial-gradient(closest-side,rgba(150,18,28,.2),transparent)}
+  .contact-section::after{background:radial-gradient(closest-side,rgba(150,18,28,.14),transparent)}
+  .faq-deco{animation:none;text-shadow:12px 10px 28px rgba(179,18,27,.35)}
+  .faq-deco::after{display:none}
+  .faq-answer{transition-duration:.3s,.25s,.3s}
+}
