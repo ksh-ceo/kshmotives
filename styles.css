@@ -29,24 +29,24 @@ ul{margin:0;padding:0;list-style:none}
 .glow-red{width:420px;height:360px;right:-120px;top:260px;background:rgba(150,18,28,.22)}
 
 /* Декор: ключевые кадры (keyframes), как на таймлайне After Effects */
-.mark{position:absolute;width:14px;height:14px;pointer-events:none;transform:rotate(45deg);border:1.5px solid rgba(190,210,235,.55);border-radius:2px;animation:drift 8s ease-in-out infinite}
+.mark{position:absolute;width:14px;height:14px;pointer-events:none;transform:rotate(45deg);background:rgba(190,210,235,.7);border-radius:2px;animation:drift 8s ease-in-out infinite}
 .mark-1{top:150px;right:13%;width:18px;height:18px;background:var(--red);border-color:#e0303a;box-shadow:0 0 18px rgba(224,48,58,.7)}
 .mark-2{top:430px;right:6%;width:30px;height:30px;filter:blur(4px);background:rgba(120,160,220,.35);border:0;animation-delay:2s}
-.mark-3{top:110px;left:12%;width:11px;height:11px;animation-delay:1s}
+.mark-3{top:110px;left:12%;width:11px;height:11px;animation-delay:1s;background:rgba(190,210,235,.8);border:0;box-shadow:0 0 10px rgba(190,210,235,.5)}
 .mark-4{top:80px;left:15%;width:16px;height:16px;background:rgba(190,210,235,.85);border:0;box-shadow:0 0 14px rgba(190,210,235,.6)}
 .mark-5{bottom:90px;right:15%;width:26px;height:26px;filter:blur(5px);background:rgba(224,48,58,.45);border:0;animation-delay:2.5s}
-.mark-6{top:130px;right:30%;width:10px;height:10px;animation-delay:4s}
+.mark-6{top:130px;right:30%;width:10px;height:10px;animation-delay:4s;background:rgba(190,210,235,.7);border:0}
 @keyframes drift{0%,100%{transform:translateY(0) rotate(45deg)}50%{transform:translateY(-10px) rotate(45deg)}}
 
 /* Шапка */
 .header{position:sticky;top:0;z-index:20;padding-top:16px;pointer-events:none}
-.header-inner{min-height:64px;padding:0 14px 0 14px;display:flex;align-items:center;gap:24px;background:rgba(7,12,22,.82);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);pointer-events:auto}
-.logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:800;letter-spacing:-.04em}
-.logo img{width:34px;height:34px;border-radius:8px;object-fit:cover}
-.logo-dot{color:var(--red)}
-.nav{display:flex;gap:32px;margin:auto;font-size:14px;color:var(--muted);font-weight:600}
+.header-inner{max-width:920px;min-height:60px;padding:0 12px 0 16px;display:flex;align-items:center;gap:24px;background:rgba(7,12,22,.82);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);pointer-events:auto}
+.logo{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:800;letter-spacing:-.04em}
+.logo img{width:28px;height:28px;border-radius:7px;object-fit:cover}
+.nav{display:flex;gap:28px;margin:auto;font-size:14px;color:var(--muted);font-weight:500}
 .nav a:hover{color:#fff}
-.header-contact{font-size:14px;font-weight:700;color:#0b101b;background:#f1f4f7;border-radius:10px;padding:10px 16px;white-space:nowrap}
+.header-contact{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#0b101b;background:#f1f4f7;border-radius:10px;padding:8px 14px;white-space:nowrap}
+.header-contact svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .header-contact:hover{background:#dfe7ef}
 
 /* Общая типографика */
@@ -60,12 +60,12 @@ h1 em,.section-title em,.contact-section h2 em{
 
 /* Первый экран */
 .hero{position:relative;min-height:calc(100vh - 120px);max-height:820px;padding:90px 0 60px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-h1{font-size:clamp(48px,7.4vw,104px);line-height:1;position:relative}
-h1 em{display:inline-block;margin-top:.04em}
-.hero-text{margin:28px 0 0;color:var(--soft);font-size:18px;line-height:1.65;position:relative}
+h1{font-size:clamp(46px,6.6vw,92px);line-height:.98;position:relative}
+h1 em{display:block;margin-top:-.08em;font-size:.76em;font-size-adjust:.42;line-height:1.15;white-space:nowrap}
+.hero-text{margin:20px 0 0;color:var(--soft);font-size:18px;line-height:1.65;position:relative}
 .hero .actions{justify-content:center;position:relative}
-.hero-key{position:absolute;left:50%;top:46%;width:300px;height:300px;transform:translate(-50%,-50%) rotate(45deg);border-radius:28px;border:2px solid rgba(150,185,235,.35);background:linear-gradient(135deg,rgba(60,100,190,.28),rgba(179,18,27,.14));filter:blur(14px);pointer-events:none;animation:keyspin 14s ease-in-out infinite}
-@keyframes keyspin{0%,100%{transform:translate(-50%,-50%) rotate(45deg) scale(1)}50%{transform:translate(-50%,-52%) rotate(52deg) scale(1.05)}}
+.hero-deco{position:absolute;left:50%;top:44%;width:min(640px,80vw);height:auto;transform:translate(-50%,-50%);opacity:.38;filter:blur(3px);pointer-events:none;user-select:none;animation:float-y 9s ease-in-out infinite}
+@keyframes float-y{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-56%)}}
 
 /* Обо мне */
 .about-section{padding-top:40px;scroll-margin-top:90px}
@@ -103,13 +103,13 @@ h1 em{display:inline-block;margin-top:.04em}
 
 /* FAQ */
 .faq-section{display:grid;grid-template-columns:1fr 1.15fr;gap:64px}
-.faq-intro{position:relative}
+.faq-intro{position:relative;justify-self:start}
+.faq-intro::before{content:"";position:absolute;left:50%;top:60%;width:520px;height:420px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(30,70,150,.45),rgba(30,70,150,0));filter:blur(40px);z-index:-2;pointer-events:none}
 .faq-intro .section-title{margin-top:12px;position:relative}
 .faq-section{position:relative;overflow:visible}
-.faq-section::before{content:"";position:absolute;left:-12%;top:40px;width:560px;height:420px;border-radius:50%;background:radial-gradient(closest-side,rgba(30,70,150,.45),rgba(30,70,150,0));filter:blur(40px);z-index:-1;pointer-events:none}
-.faq-deco{position:absolute;left:58%;top:-10px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:300px;line-height:1;color:rgba(160,190,230,.22);filter:blur(7px);z-index:-1;pointer-events:none;user-select:none;animation:float 9s ease-in-out infinite}
+.faq-deco{position:absolute;left:50%;top:50px;width:1em;margin-left:-.5em;text-align:center;font-family:var(--serif);font-style:italic;font-weight:500;font-size:300px;line-height:1;color:rgba(160,190,230,.22);filter:blur(7px);z-index:-1;pointer-events:none;user-select:none;animation:float 9s ease-in-out infinite}
 .faq-deco::after{content:"?";position:absolute;inset:0;color:rgba(179,18,27,.35);filter:blur(28px);transform:translate(12px,10px)}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-14px) rotate(-2deg)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-14px) rotate(2deg)}}
 .faq-list{border-top:1px solid var(--line)}
 .faq-item{border-bottom:1px solid var(--line)}
 .faq-question{width:100%;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0;color:var(--text);text-align:left;background:transparent;border:0;cursor:pointer;font-size:17px;font-weight:600}
@@ -132,7 +132,7 @@ h1 em{display:inline-block;margin-top:.04em}
 
 /* Подвал */
 .footer{padding:34px 20px 40px;text-align:center;color:#7f8ea3;font-size:14px;border-top:1px solid var(--line)}
-.footer span{margin:0 6px;opacity:.6}
+.footer span{margin:0 1px;opacity:.6}
 
 /* Видео */
 .video-dialog{padding:0;background:transparent;color:var(--text);border:0;max-width:min(94vw,1200px);max-height:94vh}
@@ -151,8 +151,7 @@ h1 em{display:inline-block;margin-top:.04em}
   .header-inner{min-height:58px;padding:0 10px;gap:12px}
   .logo{font-size:18px;gap:10px}
   .logo img{width:30px;height:30px}
-  .nav{gap:16px;font-size:13px}
-  .nav a:nth-child(2),.nav a:nth-child(3){display:none}
+  .nav{display:none}
   .header-contact{font-size:13px;padding:9px 12px;margin-left:auto}
   .glow-blue{width:420px;height:380px}
   .glow-red{width:260px;height:240px;top:420px}
@@ -160,8 +159,8 @@ h1 em{display:inline-block;margin-top:.04em}
   .hero-text{font-size:16px}
   .hero-text br{display:none}
   .section-title{white-space:normal}
-  .faq-deco{font-size:200px;left:auto;right:0;top:-30px}
-  .faq-section::before{width:360px;height:320px;left:-30%}
+  .faq-deco{font-size:220px;top:40px}
+  .faq-intro::before{width:340px;height:300px}
   .about-section{padding-top:30px}
   .mark-1{top:70px;right:4%}
   .mark-2{display:none}
@@ -172,10 +171,11 @@ h1 em{display:inline-block;margin-top:.04em}
   .portrait{width:84px;height:84px}
   .about-heading{gap:16px}
   .hero{min-height:auto;padding:110px 0 70px}
+  .hero-deco{width:125vw;top:40%}
   h1{font-size:clamp(40px,11.5vw,56px)}
   .mark-3{display:none}
-  .hero-key{width:200px;height:200px}
-  h1{font-size:clamp(36px,10vw,52px)}
+  .hero-deco{width:120vw;top:42%}
+  h1{font-size:clamp(36px,11vw,52px)}
   .about-copy{margin-top:22px}
   .about-copy p{font-size:15px}
   .actions{margin-top:28px}
@@ -195,7 +195,6 @@ h1 em{display:inline-block;margin-top:.04em}
   .dialog-header h2{font-size:13px}
 }
 @media(max-width:360px){
-  .nav{display:none}
   .actions{flex-direction:column}
   .button{justify-content:center}
 }
